@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Shubham Mittal — Data Infrastructure Engineer. Building scalable systems at the MTA. 99.99% uptime, 1K+ pipelines, 3.97 GPA.">
+<meta name="description" content="Shubham Mittal — Senior Software Engineer, Data Infrastructure & Platform at the MTA. Kubernetes, Airflow, Spark, Trino. 99.99% uptime across 1K+ pipelines.">
 <meta name="author" content="Shubham Mittal">
 
 <!-- Open Graph (Facebook, LinkedIn, etc.) -->
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yourdomain.com">
-<meta property="og:title" content="Shubham Mittal — - Data Infrastructure & Platform">
+<meta property="og:title" content="Shubham Mittal — Senior Software Engineer - Data Infrastructure & Platform">
 <meta property="og:description" content="Building scalable systems that transform complex data into reliable infrastructure. Currently architecting analytics platforms at the MTA.">
 <meta property="og:image" content="https://yourdomain.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -17,11 +17,11 @@
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Shubham Mittal — Software Engineer - Data Infrastructure & Platform">
+<meta name="twitter:title" content="Shubham Mittal — Senior Software Engineer - Data Infrastructure & Platform">
 <meta name="twitter:description" content="Building scalable systems that transform complex data into reliable infrastructure. Currently architecting data analytics platforms at the MTA.">
 <meta name="twitter:image" content="https://yourdomain.com/og-image.png">
 
-<title>Shubham Mittal — Software Engineer</title>
+<title>Shubham Mittal — Senior Software Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
@@ -50,16 +50,16 @@
     <a href="#contact" class="nav-item" onclick="setActive(event)">contact.sh</a>
   </div>
 
-  <a href="https://drive.google.com/file/d/1GzpImwLXbNtBKtGSbdRzZJt5HEOjLx9x/view?usp=sharing" target="_blank" class="nav-resume">view_resume.pdf</a>
+  <a href="https://docs.google.com/document/d/1gGFLQsYfuKhGUih3ahmzUwuKlAvH5-RF2CYlCCWggZE/edit?usp=sharing" target="_blank" rel="noopener" class="nav-resume">view_resume.pdf</a>
 </nav>
 
 <!-- MAIN CONTENT -->
 <main>
   <!-- HERO -->
   <section id="hero">
-    <div class="hero-prefix">$ <span>whoami</span></div>
+    <div class="hero-prefix">$ <span>whoami</span><span class="cursor" aria-hidden="true">▌</span></div>
     <h1 class="hero-name">Shubham<br><em>Mittal</em></h1>
-    <p class="hero-title">// Software Engineer 2 - Data Infrastructure & Platform</p>
+    <p class="hero-title">// Senior Software Engineer - Data Infrastructure & Platform</p>
     <p class="hero-desc">Building scalable systems that transform complex data into reliable infrastructure. Currently architecting data analytics platforms at the MTA.</p>
 
     <div class="hero-stats">
@@ -72,8 +72,8 @@
         <div class="stat-label">Uptime</div>
       </div>
       <div class="stat">
-        <div class="stat-value">3.97</div>
-        <div class="stat-label">GPA / 4.0</div>
+        <div class="stat-value">90%</div>
+        <div class="stat-label">Faster Pipelines</div>
       </div>
       <div class="stat">
         <div class="stat-value">3+</div>
@@ -82,8 +82,9 @@
     </div>
 
     <div class="hero-ctas">
-      <button class="btn" onclick="document.getElementById('contact').scrollIntoView();">Get in touch</button>
-      <button class="btn btn-secondary" onclick="document.getElementById('experience').scrollIntoView();">View work</button>
+      <a class="btn" href="https://docs.google.com/document/d/1gGFLQsYfuKhGUih3ahmzUwuKlAvH5-RF2CYlCCWggZE/edit?usp=sharing" target="_blank" rel="noopener">View resume</a>
+      <a class="btn btn-secondary" href="#contact">Get in touch</a>
+      <a class="btn btn-secondary" href="https://www.linkedin.com/in/sbmittal389" target="_blank" rel="noopener">LinkedIn</a>
     </div>
   </section>
 
@@ -92,7 +93,7 @@
     <div class="section-header">// About me</div>
     <h2>$ cat <em>about.md</em></h2>
     <div class="about-text">
-      <p>I'm a Software Engineer passionate about building data infrastructure that scales — the kind that makes teams faster and business decisions sharper.</p>
+      <p>I'm a Senior Software Engineer passionate about building data infrastructure that scales — the kind that makes teams faster and business decisions sharper.</p>
       <p>At the MTA, I've been part of building the analytics platform from the ground up. Today it powers thousands of pipelines daily, replacing legacy manual systems and giving teams access to reliable, real-time data. My work spans ETL design, platform reliability, observability, CI/CD, and cost engineering — the full stack of keeping production data systems healthy.</p>
       <p>I hold a Master's in Computer Science from Pace University (3.97 GPA) and spend my off-hours experimenting with platform tools, contributing to open source, and building AI-powered side projects.</p>
       <p>When I'm not at the keyboard, you'll find me exploring emerging tech, catching up on anime, playing soccer, or hunting for the perfect cup of coffee ☕</p>
@@ -111,15 +112,16 @@
           <span class="timeline-org">MTA — Metropolitan Transportation Authority</span>
           <span class="timeline-date">Jun 2024 – Present</span>
         </div>
-        <div class="timeline-role">Software Engineer II — Data Infrastructure & Platform</div>
+        <div class="timeline-role">Senior Software Engineer — Data Platform Infrastructure</div>
         <ul class="timeline-bullets">
-          <li>Delivered <strong>99.99% uptime</strong> across a Kubernetes-based platform supporting Trino, Airflow, and Spark.</li>
-          <li>Slashed pipeline execution time by <strong>90%</strong> by re-architecting a Spark-based ingestion to write directly into Delta Lake via Python.</li>
-          <li>Reduced on-call alert fatigue by <strong>45%</strong> with OpenTelemetry, Prometheus, Loki, and Grafana.</li>
-          <li>Engineered a Kubernetes Executor enhancement for Airflow stabilizing a <strong>$1B+ revenue critical data pipeline</strong> & leading root cause resolution of multiple P0(critical) production incidents, restoring SLA compliance within hours.</li>
-          <li>Boosted developer productivity by <strong>60%</strong> with internal Airflow DAG testing and Spark job submission tooling.</li>
-          <li>Drove GitLab-to-GitHub CI/CD migration, saving ~100 engineering hours annually.</li>
-          <li>Reduced long-term Azure storage costs via automated purge policies and lifecycle tiers.</li>
+          <li>Design and engineer a Kubernetes-based data platform supporting Airflow, Trino, Spark, and real-time apps, making architectural tradeoffs for reliability and scalability while maintaining <strong>99.99% uptime</strong> for critical production workloads.</li>
+          <li>Owned the CI/CD migration from GitLab to GitHub, building reusable workflows and git-flow standards that cut deployment overhead by <strong>2+ hours per release</strong>.</li>
+          <li>Built and standardized the observability stack (Prometheus, Grafana, Loki, OpenTelemetry) for cluster and application monitoring, improving failure detection and reducing on-call alert noise by <strong>30%</strong>.</li>
+          <li>Re-architected Spark-based ingestions to write directly to the data lake using Python, eliminating redundant Spark processing and reducing compute time by <strong>90%</strong> with significant cost savings.</li>
+          <li>Built developer tooling for local Airflow ETL and Spark testing, reducing debugging time and boosting productivity by <strong>45%</strong>.</li>
+          <li>Developed data flow frameworks that standardize DAG development and enable rapid onboarding of data into the data lake, supporting <strong>hundreds of terabytes</strong> of daily processing.</li>
+          <li>Automated infrastructure provisioning with ARM templates and shell scripts for consistent, reliable deployments.</li>
+          <li>Enabled Trino spooling to improve BI and driver performance, and configured kubelet-level PID limits for better resource utilization and cluster stability.</li>
         </ul>
       </div>
 
@@ -129,25 +131,27 @@
           <span class="timeline-org">MTA — Metropolitan Transportation Authority</span>
           <span class="timeline-date">May 2023 – May 2024</span>
         </div>
-        <div class="timeline-role">Software Engineer — Intern & Co-op</div>
+        <div class="timeline-role">Software Engineer</div>
         <ul class="timeline-bullets">
-          <li>Halved end-to-end data processing time by replacing legacy manual scripts with automated ETL pipelines.</li>
-          <li>Improved cross-org data discoverability by building metadata extractors and centralized data catalog.</li>
-          <li>Improved system reliability with PyTest suites integrated into CI/CD workflows.</li>
-          <li>Automated Azure Synapse infrastructure provisioning using REST APIs and Python.</li>
+          <li>Designed and developed ETL pipelines with open-source tools to ingest and transform data from multiple sources using Python, SQL, and Spark, storing optimized Parquet data in Delta format on Azure Data Lake Storage (ADLS).</li>
+          <li>Engineered Kubernetes Executor support for Airflow, stabilizing a <strong>$1B+ revenue-critical data pipeline</strong>, and led root-cause resolution of multiple P0 production incidents, restoring SLA compliance within hours.</li>
+          <li>Collaborated with data scientists to architect scalable data models and ETL pipelines for efficient analysis and reporting.</li>
+          <li>Improved system reliability and test coverage with PyTest suites integrated into CI/CD workflows.</li>
+          <li>Automated Azure Synapse infrastructure using REST APIs and Python, significantly reducing manual setup time.</li>
+          <li>Applied Agile and DevOps practices to accelerate development cycles and improve deployment efficiency.</li>
         </ul>
       </div>
 
       <div class="timeline-item reveal">
         <div class="timeline-dot"></div>
         <div style="display: flex; align-items: baseline; gap: 0.5rem; margin-bottom: 0.2rem;">
-          <span class="timeline-org">Ericsson</span>
+          <span class="timeline-org">Ericsson, India</span>
           <span class="timeline-date">Apr 2021 – Sep 2021</span>
         </div>
         <div class="timeline-role">Data Engineering Intern</div>
         <ul class="timeline-bullets">
-          <li>Collaborated with data scientists to design data models, improving processing efficiency by 40%.</li>
-          <li>Partnered with BI analysts to deliver customer-facing Tableau dashboards.</li>
+          <li>Improved data processing efficiency by <strong>40%</strong> by optimizing data models and ETL workflows in collaboration with data scientists.</li>
+          <li>Delivered customer-facing Tableau dashboards, partnering with BI analysts to define key performance metrics.</li>
         </ul>
       </div>
 
@@ -223,12 +227,12 @@
     <div class="section-header">// Published works</div>
     <h2>$ find . -name <em>"*.md"</em></h2>
     <div class="writing-grid">
-      <a href="https://www.mta.info/article/manual-chaos-automated-bliss-streamlining-open-data-pipelines" target="_blank" class="writing-card reveal">
+      <a href="https://www.mta.info/article/manual-chaos-automated-bliss-streamlining-open-data-pipelines" target="_blank" rel="noopener" class="writing-card reveal">
         <div class="writing-tag">blog</div>
         <div class="writing-title">From Manual Chaos to Automated Bliss: Streamlining Open Data Pipelines</div>
         <div class="writing-pub">Metropolitan Transportation Authority · 2024</div>
       </a>
-      <a href="https://link.springer.com/chapter/10.1007/978-981-16-2911-2_29" target="_blank" class="writing-card reveal">
+      <a href="https://link.springer.com/chapter/10.1007/978-981-16-2911-2_29" target="_blank" rel="noopener" class="writing-card reveal">
         <div class="writing-tag">paper</div>
         <div class="writing-title">Web Application for Music Recommendation Based on User Preferences</div>
         <div class="writing-pub">Springer Nature · 2021</div>
@@ -247,11 +251,11 @@
           <span class="channel-icon">✉</span>
           <span>mittalshubham389@gmail.com</span>
         </a>
-        <a href="https://www.linkedin.com/in/sbmittal389" target="_blank" class="contact-channel">
+        <a href="https://www.linkedin.com/in/sbmittal389" target="_blank" rel="noopener" class="contact-channel">
           <span class="channel-icon">in</span>
           <span>linkedin.com/in/sbmittal389</span>
         </a>
-        <a href="https://drive.google.com/file/d/1GzpImwLXbNtBKtGSbdRzZJt5HEOjLx9x/view?usp=sharing" target="_blank" class="contact-channel">
+        <a href="https://docs.google.com/document/d/1gGFLQsYfuKhGUih3ahmzUwuKlAvH5-RF2CYlCCWggZE/edit?usp=sharing" target="_blank" rel="noopener" class="contact-channel">
           <span class="channel-icon">📄</span>
           <span>Download Resume</span>
         </a>
@@ -283,7 +287,7 @@
 
   <!-- FOOTER -->
   <footer>
-    <span>Shubham Mittal © 2025</span>
+    <span>Shubham Mittal © <span id="year">2026</span></span>
     <span>// Built with passion and caffeine</span>
   </footer>
 </main>
@@ -311,11 +315,24 @@
     themeIcon.textContent = theme === 'dark' ? '◐' : '◑';
   }
 
+  document.getElementById('year').textContent = new Date().getFullYear();
+
   // Nav active state
   function setActive(e) {
     document.querySelectorAll('.nav-item').forEach(item => item.classList.remove('active'));
     e.target.classList.add('active');
   }
+
+  // Highlight nav item for the section in view
+  const navLinks = document.querySelectorAll('.nav-item');
+  const sectionObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + entry.target.id));
+      }
+    });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  document.querySelectorAll('main section[id]').forEach(s => sectionObserver.observe(s));
 
   // Scroll reveal
   const reveals = document.querySelectorAll('.reveal');

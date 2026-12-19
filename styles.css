@@ -836,3 +836,86 @@ footer span {
     margin-left: 0;
   }
 }
+
+/* ── LINK BUTTONS ── */
+a.btn {
+  display: inline-block;
+  text-decoration: none;
+}
+
+/* ── TERMINAL CURSOR ── */
+.cursor {
+  margin-left: 0.2rem;
+  color: var(--accent1);
+  animation: blink 1s steps(1) infinite;
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+/* ── KEYBOARD FOCUS ── */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--accent2);
+  outline-offset: 3px;
+  border-radius: 3px;
+}
+
+/* ── PHONE NAV: horizontal top bar instead of hidden sidebar ── */
+@media (max-width: 480px) {
+  nav {
+    display: flex;
+    position: sticky;
+    top: 0;
+    bottom: auto;
+    border-right: none;
+    border-bottom: 1px solid var(--fg3);
+    width: 100%;
+    height: auto;
+    padding: 0.5rem 0.75rem;
+    overflow-x: auto;
+    align-items: center;
+    gap: 0.5rem;
+    z-index: 100;
+  }
+  .nav-header,
+  .nav-section-title {
+    display: none;
+  }
+  .nav-section {
+    display: flex;
+    gap: 0.25rem;
+  }
+  .nav-item {
+    margin: 0;
+    white-space: nowrap;
+    font-size: 0.75rem;
+  }
+  .nav-item::before {
+    display: none;
+  }
+  .hero-ctas {
+    flex-wrap: wrap;
+  }
+}
+
+/* ── REDUCED MOTION ── */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
